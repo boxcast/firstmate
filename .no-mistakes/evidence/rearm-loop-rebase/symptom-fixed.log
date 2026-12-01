@@ -1,0 +1,9 @@
+1. main acknowledged its handling turn: .watcher-down = acked:handling:82539.1796148497.AAyf1e
+2. take-over (TERM held 15s, then landed) output:
+     watcher: started pid=50438 (beacon fresh)
+   .watcher-down after take-over = acked:handling:82539.1796148497.AAyf1e
+   wake queue rows = 0
+3. next turn-end re-arm output (8s):
+     watcher: attached pid=50438 (beacon 1s)
+   .watcher-down after re-arm = acked:handling:82539.1796148497.AAyf1e
+RESULT: no rearm-resurface; episode stayed quiet
